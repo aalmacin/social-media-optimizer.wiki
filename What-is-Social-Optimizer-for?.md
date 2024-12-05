@@ -12,3 +12,6 @@ A tool that helps artists optimize their social media posts by analyzing artwork
 
 ## Monetization Ideas
 # Subscription-based model with a free trial.
+
+## Name ideas
+* Rapasu - Enlarge or expand in old sumerian
